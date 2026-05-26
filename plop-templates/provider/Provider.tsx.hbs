@@ -1,0 +1,19 @@
+import React, { createContext, useContext, ReactNode } from 'react';
+
+type {{ pascalCase name }}Props = {
+	value: string,
+}
+
+const {{ pascalCase name }}Context = createContext<{{ pascalCase name }}Props>({} as {{ pascalCase name }}Props);
+
+export const use{{ pascalCase name }} = (): {{ pascalCase name }}Props => {
+	return useContext({{ pascalCase name }}Context);
+};
+
+export const {{ pascalCase name }}Provider = ({ children }: { children: ReactNode }) => {
+	return (
+		<{{ pascalCase name }}Context.Provider value={ {{> curlyOpen}} value: '' {{> curlyClose}} }>
+			{children}
+		</{{ pascalCase name }}Context.Provider>
+	);
+};

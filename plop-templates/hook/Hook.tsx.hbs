@@ -1,0 +1,14 @@
+import { useState } from 'react'
+import type { Dispatch, SetStateAction } from 'react'
+
+type Use{{pascalCase name}}Return = {
+  value: string
+  setValue: Dispatch<SetStateAction<string>>
+}
+
+export function use{{pascalCase name}} (defaultValue = ''): Use{{pascalCase name}}Return {
+
+  const [value, setValue] = useState(defaultValue)
+
+  return { value, setValue }
+}
