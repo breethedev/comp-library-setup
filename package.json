@@ -27,7 +27,8 @@
   "scripts": {
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "generate": "plop"
+    "generate": "plop",
+    "docs": "yarn workspace docs"
   },
   "workspaces": [
     "docs"
